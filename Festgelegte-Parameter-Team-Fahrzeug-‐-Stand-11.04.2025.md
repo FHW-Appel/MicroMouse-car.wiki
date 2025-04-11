@@ -11,12 +11,8 @@
 * vier Reifen
 * Sensoren (3Stk.) direkt auf der Platine, schauen durch Aussparungen in dem Gehäuse
 * 3,7V LiPo-Akkus (2 Stk. in Reihe geschaltet)
-
 * An-/ Ausschalter direkt auf die Platine
-
 * Kabel sollen wenn möglich zu einem Stecker zusammengefasst werden
-
 * Deckel "draufsteckbar"
-
 * Motoren nicht mit der Platine verbinden
 
