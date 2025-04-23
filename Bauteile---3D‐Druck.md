@@ -2,6 +2,6 @@
 | ------------- | ------------- |-------------|
 | Karossarie  | Niko  ||
 | Akkuhalter  | Thole  ||
-| Reifen | Thole  ||
+| Reifen | Christoph  ||
 | Motorhalter| Mika  | |
 
