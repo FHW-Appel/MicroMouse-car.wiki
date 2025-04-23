@@ -3,7 +3,7 @@
 ### Abmessungen des Fahrzeugs:
 * Breite: Maximal 5cm
 * Länge: ca. 7cm
-* Höhe: nicht klar definiert
+* Höhe: nicht klar definiert aber Sensoren dürfen auf höchstens 25mm Höhe sein
 
 
 ### Weiteres:
