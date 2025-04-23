@@ -17,7 +17,7 @@
 
 ***
 
-* # Motoren: 
+* ### Motoren: 
 * Schrittmotor, NEMA FLAT02, 1,8 °,0,5 A, 1,75 V 
 * https://www.reichelt.de/de/de/shop/produkt/schrittmotor_nema_flat02_1_8_0_5_a_1_75_v-335315
 * Nicht mit der Platine verbinden
