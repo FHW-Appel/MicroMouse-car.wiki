@@ -5,9 +5,9 @@
 * Länge: ca. 7cm
 * Höhe: nicht klar definiert aber Sensoren dürfen auf höchstens 25mm Höhe sein
 
-###Platine:
-*Länge: 60mm
-*Breite: 35mm
+### Platine:
+* Länge: 60mm
+* Breite: 35mm
 
 ### Weiteres:
 * Platine: noch nicht konkret festgelegt
