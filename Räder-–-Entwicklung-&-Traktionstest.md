@@ -1,6 +1,6 @@
 Für die MicroMaus wurden Reifen entwickelt, die genau zu den Anforderungen passen.
 
-## Anforderungen:
+## Anforderungen
 
 - hoher Grip auf dem Ziel-Untergrund (PLA)
 - Kompatibilität mit 4 mm Motorachsen
