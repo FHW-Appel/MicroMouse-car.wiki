@@ -1,5 +1,3 @@
-### Räder – Entwicklung & Traktionstest
-
 Für die MicroMaus wurden Reifen entwickelt, die genau zu den Anforderungen passen.
 
 Anforderungen:
