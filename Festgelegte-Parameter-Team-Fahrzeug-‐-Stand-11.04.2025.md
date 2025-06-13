@@ -9,9 +9,14 @@
 * Länge: 60mm
 * Breite: 35mm
 
+### Reifen:
+* 2 Stk.
+* Durchmesser: 39 mm
+* Breite: 4mm
+* Achsdurchmesser (Bohrung): 4,1 mm (passend für Motorachsen)
+
 ### Weiteres:
 * Platine: noch nicht konkret festgelegt
-* vier Reifen
 * Sensoren (3Stk.) direkt auf der Platine, schauen durch Aussparungen in dem Gehäuse, Infrarot bis 1,5m
 * 3,7V LiPo-Akkus (2 Stk. in Reihe geschaltet)
 * An-/ Ausschalter direkt auf die Platine
