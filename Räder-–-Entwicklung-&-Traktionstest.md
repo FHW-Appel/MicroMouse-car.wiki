@@ -1,6 +1,6 @@
 Für die MicroMaus wurden Reifen entwickelt, die genau zu den Anforderungen passen.
 
-Anforderungen:
+## Anforderungen:
 
 - hoher Grip auf dem Ziel-Untergrund (PLA)
 - Kompatibilität mit 4 mm Motorachsen
@@ -8,7 +8,6 @@ Anforderungen:
 - Ausreichender Bodenabstand
 
 
----
 
 ## Umsetzung
 
@@ -17,7 +16,7 @@ Anforderungen:
 - Verbindung von Felge und Reifen über Nut-Feder-System 
 
 
-##Finale Abmessungen: 
+## Finale Abmessungen: 
 - **Durchmesser: 39 mm**
 - **Breite: 4mm**
 - **Achsdurchmesser (Bohrung): 4,1 mm (passend für Motorachsen)**
@@ -26,8 +25,7 @@ Anforderungen:
 
 ## Traktionstest
 
-### Testziel  
-Bestimmung des Haftreibungskoeffizienten (μ) zur Berechnung der maximalen Beschleunigung ohne Schlupf.
+**Testziel:** Bestimmung des Haftreibungskoeffizienten (μ) zur Berechnung der maximalen Beschleunigung ohne Schlupf.
 
 ### Testaufbau
 
@@ -37,13 +35,9 @@ Bestimmung des Haftreibungskoeffizienten (μ) zur Berechnung der maximalen Besch
 
 ### Ergebnis
 
-**Haftreibungskoeffizient:**
+**Haftreibungskoeffizient:** μ = tan(13°) ≈ 0,23
 
-μ = tan(13°) ≈ 0,23
-
-**Maximale Beschleunigung:**
-
-a_max = μ * g = 0,23 * 9,81 ≈ 2,26 m/s²
+**Maximale Beschleunigung:** a_max = μ * g = 0,23 * 9,81 ≈ 2,26 m/s²
 
 
 
