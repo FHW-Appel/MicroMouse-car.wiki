@@ -8,3 +8,4 @@ Auf den folgenden Seiten finden Sie weitere Angeben zu Bauteilen, Maßen und wei
 MicroMaus Car Team
 Christoph Ernst, Luise Nißen, Niko Rumpf, Mika Feige, Thole Zeeh 
 
+![WhatsApp Bild 2025-06-27 um 16 06 40_f8041c27](https://github.com/user-attachments/assets/ce9d7f7d-b079-449c-bd09-5498f43a17fd)
