@@ -1,13 +1,13 @@
 # Allgemeine Parameter
 
 ### Abmessungen des Fahrzeugs:
-* Breite: Maximal 5cm
+* Breite: Maximal 5,5cm
 * Länge: ca. 7cm
 * Höhe: nicht klar definiert aber Sensoren dürfen auf höchstens 25mm Höhe sein
 
 ### Platine:
-* Länge: 60mm
-* Breite: 35mm
+* Länge: 70mm
+* Breite: 50mm
 
 ### Reifen:
 * 2 Stk.
@@ -16,12 +16,11 @@
 * Achsdurchmesser (Bohrung): 4,1 mm (passend für Motorachsen)
 
 ### Weiteres:
-* Platine: noch nicht konkret festgelegt
-* Sensoren (3Stk.) direkt auf der Platine, schauen durch Aussparungen in dem Gehäuse, Infrarot bis 1,5m
+* Sensoren (4Stk.) auf Halterung an der Front und dem Heck, überkreuz ausgerichtet, Infrarot bis 1,5m
 * 3,7V LiPo-Akkus (2 Stk. in Reihe geschaltet)
 * An-/ Ausschalter direkt auf die Platine
-* Kabel sollen wenn möglich zu einem Stecker zusammengefasst werden
-* Deckel "draufsteckbar" -> optional
+* Kabel vorne und hinten jeweils zu einem Kabelbaum (Sensor + Akku + Motor) zusammenfassen
+* Deckel draufsteckbar
 
 ***
 
